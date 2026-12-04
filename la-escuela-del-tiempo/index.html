@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Escuela del Tiempo – El reloj sin manecillas — P. J. Gutiérrez Morales | Fantasía juvenil</title>
+  <link rel="canonical" href="https://elrincondelautopublicado.github.io/la-escuela-del-tiempo/" />
+  <meta property="og:url" content="https://elrincondelautopublicado.github.io/la-escuela-del-tiempo/" />
+  <meta name="description" content="La Escuela del Tiempo – El reloj sin manecillas, de P. J. Gutiérrez Morales. Fantasía juvenil, aventura y misterio: una escuela oculta donde los alumnos aprenden danzas capaces de manipular el tiempo." />
+  <meta name="author" content="P. J. Gutiérrez Morales" />
+  <meta name="keywords" content="La Escuela del Tiempo, El reloj sin manecillas, P. J. Gutiérrez Morales, fantasía juvenil, viajes en el tiempo, trilogía, Kindle Unlimited" />
+  <meta property="og:title" content="La Escuela del Tiempo – El reloj sin manecillas — P. J. Gutiérrez Morales" />
+  <meta property="og:description" content="Una escuela oculta, danzas capaces de manipular el tiempo y una antigua profecía. Primer libro de una trilogía completa de fantasía juvenil." />
+  <meta property="og:type" content="book" />
+  <meta property="og:image" content="portada.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="portada.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%230d1420' stroke='%23d4a548' stroke-width='4'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' font-family='Georgia' fill='%23d4a548'%3EE%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --noche: #0d1420;
+      --noche-2: #121b2a;
+      --noche-3: #1a2536;
+      --oro: #d4a548;
+      --oro-claro: #f0cf82;
+      --oro-hondo: #9c7428;
+      --verdin: #4f8a6e;
+      --verdin-claro: #7fbf9f;
+      --pergamino: #f1e8d6;
+      --suave: #b3ab9a;
+      --linea: rgba(212, 165, 72, .22);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--noche); color: var(--pergamino); font-family: 'Sorts Mill Goudy', Georgia, serif; font-size: 1.06rem; line-height: 1.78; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { max-width: 100%; }
+    ::selection { background: var(--oro); color: var(--noche); }
+    .wrap { width: min(1100px, 92vw); margin: 0 auto; }
+    [hidden] { display: none !important; }
+
+    /* NAV */
+    nav { position: sticky; top: 0; z-index: 50; background: rgba(13,20,32,.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--oro-hondo); }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 0; }
+    .brand { font-family: 'IM Fell English SC', serif; font-size: 1.2rem; color: var(--oro); letter-spacing: .06em; }
+    nav .links { display: flex; align-items: center; gap: 22px; }
+    nav a { font-family: 'IM Fell English SC', serif; color: var(--pergamino); text-decoration: none; font-size: 1rem; letter-spacing: .05em; transition: color .2s; }
+    nav a:hover, nav a:focus-visible { color: var(--oro-claro); }
+    .nav-toggle { display: none; background: none; border: 0; cursor: pointer; width: 42px; height: 34px; padding: 6px; }
+    .nav-toggle span { display: block; height: 2px; background: var(--oro); margin: 5px 0; transition: transform .25s, opacity .25s; }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* BOTONES */
+    .btn { display: inline-flex; align-items: center; gap: 9px; padding: 13px 26px; border-radius: 40px; text-decoration: none; font-family: 'IM Fell English SC', serif; font-size: 1.05rem; letter-spacing: .06em; transition: transform .2s, background .2s, color .2s, border-color .2s; cursor: pointer; border: 0; }
+    .btn-oro { background: linear-gradient(180deg, var(--oro-claro), var(--oro)); color: var(--noche); }
+    .btn-oro:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn-ghost { background: transparent; color: var(--oro-claro); border: 1px solid var(--oro); }
+    .btn-ghost:hover { background: var(--oro); color: var(--noche); transform: translateY(-2px); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+
+    /* TITULARES */
+    .section-title { font-family: 'IM Fell English SC', serif; font-weight: 400; font-size: clamp(2rem, 4.8vw, 3.1rem); color: var(--oro-claro); line-height: 1.12; letter-spacing: .02em; }
+    .section-title span { color: var(--verdin-claro); }
+    .rule { position: relative; width: 140px; height: 1px; background: var(--oro); margin: 22px 0 36px; }
+    .rule::after { content: '✦'; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-52%); background: var(--noche); color: var(--oro); padding: 0 8px; font-size: .9rem; line-height: 1; }
+    .alt .rule::after { background: var(--noche-2); }
+    .center { text-align: center; }
+    .center .rule { margin-left: auto; margin-right: auto; }
+    .eyebrow { font-family: 'IM Fell English SC', serif; font-size: 1.02rem; letter-spacing: .14em; color: var(--verdin-claro); }
+    section { padding: 92px 0; }
+    .alt { background: var(--noche-2); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+    .intro { max-width: 60ch; margin: 0 auto 34px; color: var(--suave); text-align: center; }
+
+    /* PROMO (se muestra solo en las fechas) */
+    .promo { background: linear-gradient(90deg, var(--oro-hondo), var(--oro)); color: var(--noche); text-align: center; padding: 12px 5vw; font-family: 'IM Fell English SC', serif; font-size: 1.08rem; letter-spacing: .03em; }
+    .promo a { color: var(--noche); font-weight: 700; }
+
+    /* HERO */
+    .hero { padding: 68px 0 92px; background: radial-gradient(ellipse at 25% 40%, rgba(212,165,72,.16), transparent 60%), radial-gradient(ellipse at 85% 80%, rgba(79,138,110,.14), transparent 55%), var(--noche); border-bottom: 1px solid var(--oro-hondo); }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: 60px; align-items: center; }
+    .cover-frame { border: 1px solid var(--oro); padding: 10px; background: rgba(212,165,72,.06); box-shadow: 0 20px 60px rgba(0,0,0,.55), 0 0 40px rgba(212,165,72,.12); transition: transform .4s; }
+    .cover-frame:hover { transform: translateY(-6px); }
+    .cover-frame img { display: block; width: 100%; height: auto; }
+    .hero-text h1 { font-family: 'IM Fell English SC', serif; font-weight: 400; font-size: clamp(2.4rem, 6.2vw, 4.3rem); line-height: 1.02; color: var(--oro-claro); margin-top: 12px; }
+    .hero-text h1 em { display: block; font-style: normal; color: var(--pergamino); font-size: .5em; letter-spacing: .08em; margin-top: 12px; }
+    .hero-text .autor { margin-top: 22px; font-family: 'IM Fell English SC', serif; font-size: 1.2rem; letter-spacing: .1em; color: var(--oro); }
+    .hero-text .tagline { margin-top: 18px; font-style: italic; font-size: clamp(1.12rem, 2.3vw, 1.35rem); color: var(--pergamino); max-width: 40ch; line-height: 1.5; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .badge { display: inline-flex; align-items: center; gap: 9px; padding: 6px 15px; border: 1px solid var(--oro-hondo); border-radius: 40px; font-family: 'IM Fell English SC', serif; font-size: .98rem; letter-spacing: .04em; color: var(--oro-claro); }
+    .badge .punto { width: 7px; height: 7px; border-radius: 50%; background: var(--verdin-claro); }
+
+    /* CUERPO */
+    .cuerpo { max-width: 62ch; margin: 0 auto; }
+    .cuerpo p { margin-bottom: 22px; font-size: 1.14rem; }
+    .cuerpo p:first-child::first-letter { font-family: 'IM Fell English SC', serif; float: left; font-size: 4.1rem; line-height: .82; padding: 6px 10px 0 0; color: var(--oro); }
+    .cuerpo p.suelta { font-style: italic; font-size: 1.28rem; color: var(--oro-claro); padding-left: 22px; border-left: 2px solid var(--verdin); }
+
+    /* TRILOGÍA */
+    .trilogia { display: grid; grid-template-columns: 260px 1fr; gap: 50px; align-items: center; max-width: 900px; margin: 0 auto; }
+    .trilogia img { display: block; width: 100%; height: auto; border: 1px solid var(--oro); box-shadow: 0 16px 44px rgba(0,0,0,.5); }
+    .trilogia p { margin-bottom: 18px; font-size: 1.1rem; }
+
+    /* AUTOR */
+    .autor-grid { display: grid; grid-template-columns: 300px 1fr; gap: 54px; align-items: center; max-width: 920px; margin: 0 auto; }
+    .medallon { justify-self: center; width: 270px; height: 270px; border-radius: 50%; overflow: hidden; border: 2px solid var(--oro); box-shadow: 0 0 0 8px rgba(212,165,72,.08), 0 14px 40px rgba(0,0,0,.5); }
+    .medallon img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.12); }
+    .autor-texto h3 { font-family: 'IM Fell English SC', serif; font-weight: 400; font-size: clamp(1.9rem, 3.4vw, 2.5rem); color: var(--oro-claro); line-height: 1.15; }
+    .autor-texto p { margin-top: 16px; font-size: 1.08rem; }
+
+    /* COMPRA */
+    .idiomas { display: flex; justify-content: center; margin: 0 auto 30px; width: max-content; max-width: 100%; border: 1px solid var(--oro); border-radius: 40px; overflow: hidden; }
+    .idiomas button { font-family: 'IM Fell English SC', serif; font-size: 1.05rem; letter-spacing: .05em; padding: 9px 24px; border: 0; background: transparent; color: var(--oro-claro); cursor: pointer; transition: background .2s, color .2s; }
+    .idiomas button[aria-pressed="true"] { background: var(--oro); color: var(--noche); }
+    .idiomas button:not([aria-pressed="true"]):hover { background: rgba(212,165,72,.15); }
+    .formatos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; max-width: 780px; margin: 0 auto; }
+    .formato { background: var(--noche-3); border: 1px solid var(--linea); border-radius: 6px; padding: 32px 26px; text-align: center; transition: transform .25s, border-color .25s; }
+    .formato:hover { transform: translateY(-5px); border-color: var(--oro); }
+    .formato img { width: 150px; height: auto; display: block; margin: 0 auto 20px; border: 1px solid var(--oro-hondo); }
+    .formato h3 { font-family: 'IM Fell English SC', serif; font-weight: 400; font-size: 1.45rem; color: var(--oro-claro); margin-bottom: 6px; line-height: 1.2; }
+    .formato .extra { display: block; margin-bottom: 20px; font-style: italic; color: var(--suave); font-size: .98rem; }
+    .nota-ku { max-width: 780px; margin: 28px auto 0; text-align: center; color: var(--suave); }
+    .nota-ku strong { color: var(--verdin-claro); font-weight: 400; }
+
+    /* REDES */
+    .redes { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .red { display: inline-flex; align-items: center; gap: 11px; padding: 13px 26px; background: var(--noche-3); border: 1px solid var(--oro-hondo); border-radius: 40px; color: var(--pergamino); text-decoration: none; font-family: 'IM Fell English SC', serif; font-size: 1.05rem; letter-spacing: .03em; transition: transform .2s, background .2s, color .2s; }
+    .red:hover { transform: translateY(-3px); background: var(--oro); color: var(--noche); }
+    .red svg { width: 19px; height: 19px; fill: currentColor; }
+
+    /* FOOTER */
+    footer { padding: 52px 0 58px; text-align: center; border-top: 1px solid var(--oro-hondo); background: var(--noche); color: var(--suave); font-size: .95rem; }
+    footer a { color: var(--oro-claro); text-decoration: none; border-bottom: 1px solid var(--linea); }
+    footer a:hover { color: var(--oro); border-color: var(--oro); }
+
+    /* REVEAL */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.show { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 42px; text-align: center; } .cover-frame { max-width: 290px; margin: 0 auto; } .hero-text .tagline { margin-left: auto; margin-right: auto; } .cta-row, .badges { justify-content: center; } .autor-grid, .trilogia { grid-template-columns: 1fr; gap: 32px; text-align: center; } .trilogia img { max-width: 240px; margin: 0 auto; } }
+    @media (max-width: 880px) { section { padding: 70px 0; } .nav-toggle { display: block; margin-left: auto; } nav .links { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; background: var(--noche); border-bottom: 1px solid var(--oro-hondo); max-height: 0; overflow: hidden; transition: max-height .3s ease; } nav .links.open { max-height: 460px; } nav .links a { padding: 15px 6vw; width: 100%; border-bottom: 1px solid var(--linea); } }
+  </style>
+  <!-- GoatCounter (analitica sin cookies) -->
+  <script data-goatcounter="https://rafamariscalroca.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+  <!-- Promociones gratuitas: cada aviso se muestra solo entre sus fechas (lo controla el script del final) -->
+  <div class="promo" data-desde="2026-11-30" data-hasta="2026-12-04" hidden>
+    ✦ Del 30 de noviembre al 4 de diciembre: primer libro gratis. <a href="#comprar">Consíguelo aquí</a>
+  </div>
+  <div class="promo" data-desde="2026-12-09" data-hasta="2026-12-13" hidden>
+    ✦ Del 9 al 13 de diciembre: trilogía completa gratis. <a href="#comprar">Consíguela aquí</a>
+  </div>
+
+  <nav>
+    <div class="wrap">
+      <span class="brand">La Escuela del Tiempo</span>
+      <div class="links" id="navLinks">
+        <a href="../index.html">&larr; La librería</a>
+        <a href="#historia">La historia</a>
+        <a href="#trilogia">La trilogía</a>
+        <a href="#autor">El autor</a>
+        <a href="#comprar">Conseguirlo</a>
+        <a href="#redes">Redes</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="cover-frame reveal">
+        <img src="portada.jpg" alt="Portada de La Escuela del Tiempo – El reloj sin manecillas, de P. J. Gutiérrez Morales: una chica de espaldas sube unas escaleras hacia un gran reloj dorado sin manecillas" loading="eager" decoding="async" />
+      </div>
+      <div class="hero-text reveal">
+        <div class="eyebrow">Fantasía juvenil · Aventura · Misterio</div>
+        <h1>La Escuela del Tiempo<em>El reloj sin manecillas</em></h1>
+        <div class="autor">P. J. Gutiérrez Morales</div>
+        <p class="tagline">Una escuela oculta en la que los alumnos aprenden danzas capaces de manipular el tiempo y viajar a su propio pasado.</p>
+        <div class="badges">
+          <span class="badge"><span class="punto" aria-hidden="true"></span> Libro I de una trilogía completa</span>
+          <span class="badge"><span class="punto" aria-hidden="true"></span> En Kindle Unlimited</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-oro" href="https://www.amazon.es/dp/B0HQK5KMPM" target="_blank" rel="noopener">Conseguir el libro</a>
+          <a class="btn btn-ghost" href="#trilogia">Ver la trilogía</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="historia">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">La <span>historia</span></h2>
+        <div class="rule reveal"></div>
+      </div>
+      <div class="cuerpo reveal">
+        <p>Tras la desaparición de su hermano mellizo, Kali se muda con sus padres a un pequeño pueblo donde descubre una escuela oculta en la que los alumnos aprenden danzas capaces de manipular el tiempo y viajar a su propio pasado.</p>
+        <p class="suelta">Allí encontrará nuevos amigos, descubrirá una antigua profecía y aprenderá que cambiar el pasado no siempre significa arreglarlo.</p>
+        <p>El reloj sin manecillas es el primer libro de La Escuela del Tiempo, una trilogía completa de fantasía juvenil sobre la amistad, la pérdida, los viajes en el tiempo y las decisiones que marcan nuestras vidas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="trilogia" class="alt">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">La <span>trilogía</span> completa</h2>
+        <div class="rule reveal"></div>
+      </div>
+      <div class="trilogia reveal">
+        <img src="trilogia.jpg" alt="Portada de La Escuela del Tiempo – Trilogía completa: un castillo con un gran reloj en la fachada, de noche, entre estandartes de colores" loading="lazy" />
+        <div>
+          <p>La historia de Kali continúa hasta el final en los tres libros de La Escuela del Tiempo, reunidos también en un único volumen: la trilogía completa.</p>
+          <div class="cta-row">
+            <a class="btn btn-oro" href="https://www.amazon.es/dp/B0HSN9XXF5" target="_blank" rel="noopener">Trilogía completa en Amazon</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="autor">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">El <span>autor</span></h2>
+        <div class="rule reveal"></div>
+      </div>
+      <div class="autor-grid">
+        <div class="medallon reveal">
+          <img src="pjgm-emblema.jpg" alt="Logo de la trilogía La Escuela del Tiempo: las letras PJGM en dorado sobre la esfera de un reloj de bolsillo antiguo" loading="lazy" />
+        </div>
+        <div class="autor-texto reveal">
+          <h3>P. J. Gutiérrez Morales</h3>
+          <p>P. J. Gutiérrez Morales es autor de La Escuela del Tiempo, una trilogía juvenil de fantasía, aventura y misterio temporal.</p>
+          <p>Su afición por las historias juveniles de magia y su interés por las teorías sobre los viajes en el tiempo lo llevaron a imaginar qué ocurriría si pudiéramos intervenir de verdad en nuestro pasado.</p>
+          <p>Quiso que lo extraordinario conviviera con una vida reconocible. Por eso, junto a una escuela oculta, viajes temporales y danzas capaces de alterar el tiempo, sus protagonistas tienen amistades, familia, pérdidas, música y problemas cotidianos que también forman parte de sus vidas.</p>
+          <div class="cta-row"><a class="btn btn-ghost" href="#redes">Ver sus redes</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comprar" class="alt">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">Consigue <span>el libro</span></h2>
+        <div class="rule reveal"></div>
+        <p class="intro reveal">Disponible en Amazon, en español y en inglés. Elige el idioma.</p>
+      </div>
+      <div class="idiomas reveal" id="idiomas" role="group" aria-label="Idioma de la edición">
+        <button type="button" data-idioma="es" aria-pressed="true">Español</button>
+        <button type="button" data-idioma="en" aria-pressed="false">English</button>
+      </div>
+      <div class="formatos" data-edicion="es">
+        <div class="formato">
+          <img src="portada.jpg" alt="Portada de El reloj sin manecillas" loading="lazy" />
+          <h3>El reloj sin manecillas</h3>
+          <span class="extra">Primer libro · en español</span>
+          <a class="btn btn-oro" href="https://www.amazon.es/dp/B0HQK5KMPM" target="_blank" rel="noopener">Ir a Amazon.es</a>
+        </div>
+        <div class="formato">
+          <img src="trilogia.jpg" alt="Portada de la trilogía completa" loading="lazy" />
+          <h3>Trilogía completa</h3>
+          <span class="extra">Los tres libros · en español</span>
+          <a class="btn btn-oro" href="https://www.amazon.es/dp/B0HSN9XXF5" target="_blank" rel="noopener">Ir a Amazon.es</a>
+        </div>
+      </div>
+      <div class="formatos" data-edicion="en">
+        <div class="formato">
+          <img src="portada-en.jpg" alt="Cover of the first book, English edition" loading="lazy" />
+          <h3>Primer libro</h3>
+          <span class="extra">Edición en inglés</span>
+          <a class="btn btn-oro" href="https://www.amazon.com/dp/B0HR1DSSBS" target="_blank" rel="noopener">Ir a Amazon.com</a>
+        </div>
+        <div class="formato">
+          <img src="trilogia-en.jpg" alt="Cover of the complete trilogy, English edition" loading="lazy" />
+          <h3>Trilogía completa</h3>
+          <span class="extra">Edición en inglés</span>
+          <a class="btn btn-oro" href="https://www.amazon.com/dp/B0HSNHV1NN" target="_blank" rel="noopener">Ir a Amazon.com</a>
+        </div>
+      </div>
+      <p class="nota-ku reveal">Todos los libros están también disponibles en <strong>Kindle Unlimited</strong>.</p>
+    </div>
+  </section>
+
+  <section id="redes">
+    <div class="wrap center">
+      <h2 class="section-title reveal">Sigue a <span>P. J.</span></h2>
+      <div class="rule reveal"></div>
+      <div class="redes reveal">
+        <a class="red" href="https://www.instagram.com/pjgutierrezmorales/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.23 1 .5 1.4.94.44.43.71.83.94 1.4.17.42.37 1.02.42 2.22.06 1.27.07 1.67.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.23.6-.5 1-.94 1.4-.43.44-.83.71-1.4.94-.42.17-1.02.37-2.22.42-1.27.06-1.67.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.23-1-.5-1.4-.94-.44-.43-.71-.83-.94-1.4-.17-.42-.37-1.02-.42-2.22C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.23-.6.5-1 .94-1.4.43-.44.83-.71 1.4-.94.42-.17 1.02-.37 2.22-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.16 0-3.5 0-4.74.07-.96.04-1.42.2-1.72.32-.36.14-.6.3-.86.56-.26.26-.42.5-.56.86-.12.3-.28.76-.32 1.72C3.73 8.77 3.72 9.1 3.72 12s0 3.23.07 4.47c.04.96.2 1.42.32 1.72.14.36.3.6.56.86.26.26.5.42.86.56.3.12.76.28 1.72.32 1.24.06 1.58.07 4.74.07s3.5 0 4.74-.07c.96-.04 1.42-.2 1.72-.32.36-.14.6-.3.86-.56.26-.26.42-.5.56-.86.12-.3.28-.76.32-1.72.06-1.24.07-1.58.07-4.47s0-3.23-.07-4.47c-.04-.96-.2-1.42-.32-1.72a2.3 2.3 0 0 0-.56-.86 2.3 2.3 0 0 0-.86-.56c-.3-.12-.76-.28-1.72-.32C15.5 4 15.16 4 12 4zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28zm6.3-2.1a1.16 1.16 0 1 1-2.32 0 1.16 1.16 0 0 1 2.32 0z"/></svg>
+          Instagram · @pjgutierrezmorales
+        </a>
+        <a class="red" href="https://www.goodreads.com/author/show/73439077.P_J_Guti_rrez_Morales" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm7.1 3.5c-2.3 0-3.8 1.9-3.8 4.4 0 2.6 1.4 4.3 3.6 4.3 1.1 0 2-.5 2.6-1.4v1c0 1.8-.9 2.7-2.5 2.7-1.1 0-1.9-.5-2.2-1.4H8.6c.3 1.6 1.6 2.6 3.4 2.6 2.4 0 3.7-1.4 3.7-4V6.7h-1.2v1.5c-.5-1.1-1.4-1.7-2.4-1.7zm.1 1.2c1.6 0 2.5 1.3 2.5 3.2 0 2-1 3.2-2.5 3.2s-2.5-1.3-2.5-3.2 1-3.2 2.5-3.2z"/></svg>
+          Goodreads
+        </a>
+        <a class="red" href="https://www.amazon.es/stores/author/B0HQNTZQSJ" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2H4zm0 4h10v2H4zm0 4h16v2H4zm0 4h10v2H4z"/></svg>
+          Página de autor en Amazon
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> P. J. Gutiérrez Morales · <em>La Escuela del Tiempo</em>. Todos los derechos reservados.</p>
+    <p style="margin-top:8px;"><a href="../index.html">&larr; Volver a La librería de los que publican solos</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Avisos de promoción: visibles solo entre data-desde y data-hasta (ambos incluidos)
+    (function () {
+      const hoy = new Date(); hoy.setHours(12, 0, 0, 0);
+      document.querySelectorAll('.promo').forEach(p => {
+        const d = new Date(p.dataset.desde + 'T00:00:00');
+        const h = new Date(p.dataset.hasta + 'T23:59:59');
+        p.hidden = !(hoy >= d && hoy <= h);
+      });
+    })();
+
+    // Menú móvil
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
+      const closeMenu = () => { navToggle.classList.remove('open'); navLinks.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); navToggle.setAttribute('aria-label','Abrir menú'); };
+      navToggle.addEventListener('click', () => { const w = !navLinks.classList.contains('open'); navToggle.classList.toggle('open',w); navLinks.classList.toggle('open',w); navToggle.setAttribute('aria-expanded',String(w)); navToggle.setAttribute('aria-label',w?'Cerrar menú':'Abrir menú'); });
+      navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+      document.addEventListener('keydown', e => { if (e.key==='Escape') closeMenu(); });
+    }
+
+    // Selector de edición ES / EN
+    (function () {
+      const botones = document.querySelectorAll('#idiomas button');
+      const bloques = document.querySelectorAll('[data-edicion]');
+      function mostrar(id) {
+        bloques.forEach(b => { b.hidden = b.dataset.edicion !== id; });
+        botones.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.idioma === id)));
+      }
+      botones.forEach(b => b.addEventListener('click', () => mostrar(b.dataset.idioma)));
+      mostrar('es');
+    })();
+
+    // Reveal al hacer scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
