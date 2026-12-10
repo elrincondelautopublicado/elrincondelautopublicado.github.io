@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ====== SEO ====== -->
+  <title>Viaje a mi destino — Maika R. Breto | Romántica contemporánea</title>
+  <link rel="canonical" href="https://elrincondelautopublicado.github.io/viaje-a-mi-destino/" />
+  <meta property="og:url" content="https://elrincondelautopublicado.github.io/viaje-a-mi-destino/" />
+  <meta name="description" content="Viaje a mi destino, de Maika R. Breto. A los 42 años, María deja su vida de siempre y se muda a Asturias. Allí la espera Sergio… y una voz que aún no conoce en persona. Primera entrega de la Saga Destino." />
+  <meta name="author" content="Maika R. Breto" />
+  <meta name="keywords" content="Viaje a mi destino, Maika R. Breto, romántica contemporánea, Saga Destino, Asturias, segundas oportunidades, humor, autopublicado" />
+  <meta property="og:title" content="Viaje a mi destino — Maika R. Breto" />
+  <meta property="og:description" content="Porque no es dónde. Es con quién." />
+  <meta property="og:type" content="book" />
+  <meta property="og:image" content="portada.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="portada.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316281f'/%3E%3Cpath d='M32 50s-16-9.6-16-21a9 9 0 0 1 16-5.6A9 9 0 0 1 48 29c0 11.4-16 21-16 21z' fill='%23b85c74'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============ PALETA: verde monte, burdeos y dorado atardecer.
+       Inspirada en la portada: pueblo asturiano al atardecer,
+       verde oscuro, granate y luz cálida. ============ */
+    :root {
+      --noche: #16281f;       /* fondo principal, verde monte */
+      --noche-2: #1c3227;     /* secciones alternas */
+      --noche-3: #24402f;     /* cajas */
+      --noche-hondo: #0d1a13;
+      --vino: #b85c74;        /* acento principal, burdeos rosado */
+      --vino-claro: #d98a9c;
+      --rosa: #c97b8d;
+      --dorado: #d9a05b;      /* dorado atardecer */
+      --hueso: #f6efe3;
+      --texto: #e3ddcf;
+      --texto-suave: #a9b3a2;
+      --linea: rgba(184, 92, 116, .26);
+      --sombra: 0 22px 58px rgba(0, 0, 0, .55);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--noche);
+      color: var(--texto);
+      font-family: 'Raleway', system-ui, sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; }
+    ::selection { background: var(--vino); color: var(--hueso); }
+
+    .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+
+    /* ============ NAV ============ */
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(22, 40, 31, .92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--linea);
+    }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 0; }
+    .brand { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--hueso); letter-spacing: .04em; font-style: italic; }
+    nav .links { display: flex; align-items: center; gap: 24px; }
+    nav a {
+      color: var(--texto-suave); text-decoration: none; font-size: .84rem;
+      letter-spacing: .04em; transition: color .2s;
+    }
+    nav a:hover, nav a:focus-visible { color: var(--vino-claro); }
+    nav a.home { color: var(--hueso); }
+
+    .nav-toggle { display: none; background: none; border: 0; cursor: pointer; width: 42px; height: 34px; padding: 6px; }
+    .nav-toggle span { display: block; height: 2px; background: var(--vino); margin: 5px 0; transition: transform .25s, opacity .25s; }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ============ BOTONES ============ */
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 14px 28px; border-radius: 3px; text-decoration: none;
+      font-family: 'Raleway', sans-serif; font-size: .82rem; font-weight: 500;
+      letter-spacing: .12em; text-transform: uppercase;
+      transition: transform .2s, background .2s, color .2s, box-shadow .2s, border-color .2s;
+    }
+    .btn-vino { background: linear-gradient(135deg, var(--vino), #8a3b4f); color: #fff; box-shadow: 0 12px 28px rgba(184, 92, 116, .3); }
+    .btn-vino:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(184, 92, 116, .4); }
+    .btn-ghost { background: transparent; color: var(--vino-claro); border: 1px solid var(--linea); }
+    .btn-ghost:hover { border-color: var(--vino); color: var(--vino); transform: translateY(-2px); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+
+    /* ============ TITULARES ============ */
+    .section-title {
+      font-family: 'Cormorant Garamond', serif; font-weight: 500;
+      font-size: clamp(2.1rem, 5vw, 3.3rem); color: var(--hueso); line-height: 1.12;
+    }
+    .section-title span { color: var(--vino-claro); }
+    .rule { width: 84px; height: 1px; background: linear-gradient(90deg, var(--vino), transparent); margin: 20px 0 34px; }
+    .center { text-align: center; }
+    .center .rule { margin-left: auto; margin-right: auto; background: linear-gradient(90deg, transparent, var(--vino), transparent); }
+    .eyebrow { font-size: .74rem; letter-spacing: .3em; text-transform: uppercase; color: var(--dorado); }
+
+    section { padding: 94px 0; }
+    .alt { background: var(--noche-2); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+
+    /* ============ HERO ============ */
+    .hero { padding: 68px 0 94px; position: relative; overflow: hidden; }
+    .hero::before {
+      content: ''; position: absolute; top: -240px; left: 50%; transform: translateX(-50%);
+      width: 960px; height: 640px; pointer-events: none;
+      background: radial-gradient(ellipse at center, rgba(217, 160, 91, .14), transparent 68%);
+    }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: 62px; align-items: center; position: relative; }
+    .cover-frame {
+      position: relative; border-radius: 4px; overflow: hidden; background: var(--noche-hondo);
+      box-shadow: var(--sombra); border: 1px solid var(--linea);
+      transform: rotate(-1.2deg); transition: transform .4s;
+    }
+    .cover-frame:hover { transform: rotate(0) translateY(-6px); }
+    .cover-frame img { display: block; width: 100%; height: auto; }
+    .cover-fallback {
+      display: grid; place-items: center; aspect-ratio: 2/3; padding: 30px; text-align: center;
+      color: var(--vino-claro); font-family: 'Cormorant Garamond', serif; font-size: 2rem;
+    }
+    .hero-text h1 {
+      font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 8vw, 5.4rem); line-height: 1;
+      color: var(--hueso); margin-top: 12px;
+    }
+    .hero-text h1 .script { font-family: 'Caveat', cursive; font-weight: 600; color: var(--vino-claro); }
+    .hero-text .autora { margin-top: 18px; font-size: .86rem; letter-spacing: .2em; text-transform: uppercase; color: var(--hueso); }
+    .hero-text .tagline {
+      margin-top: 24px; font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.25rem, 2.6vw, 1.7rem); color: var(--vino-claro); max-width: 30ch; line-height: 1.4;
+      font-style: italic;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 9px; margin-top: 22px;
+      padding: 8px 16px; border: 1px solid var(--linea); border-radius: 40px; background: rgba(36, 64, 47, .6);
+      font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--texto);
+    }
+    .badge .punto { width: 8px; height: 8px; border-radius: 50%; background: var(--vino); box-shadow: 0 0 0 4px rgba(184, 92, 116, .22); }
+
+    /* ============ CUERPO ============ */
+    .cuerpo { max-width: 62ch; margin: 0 auto; }
+    .cuerpo p { margin-bottom: 22px; font-size: 1.06rem; }
+    .cuerpo p.suelta {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--hueso);
+      padding-left: 22px; border-left: 2px solid var(--vino);
+      font-style: italic;
+    }
+    .cuerpo p.cierre {
+      margin-top: 38px; font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem; color: var(--vino-claro); text-align: center; font-style: italic;
+    }
+    .intro { max-width: 58ch; margin: 0 auto 34px; color: var(--texto-suave); text-align: center; }
+
+    /* ============ AUTORA ============ */
+    .autora-grid { display: grid; grid-template-columns: 300px 1fr; gap: 54px; align-items: start; max-width: 980px; margin: 0 auto; }
+    .medallon {
+      justify-self: center; width: 260px; height: 260px; border-radius: 50%;
+      overflow: hidden; background: var(--noche-3); display: grid; place-items: center;
+      box-shadow: var(--sombra); border: 2px solid var(--vino);
+    }
+    .medallon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .medallon .inicial { font-family: 'Cormorant Garamond', serif; font-size: 4.5rem; color: var(--vino-claro); }
+    .autora-texto h3 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3.4vw, 2.4rem); color: var(--hueso); line-height: 1.15; }
+    .autora-texto .rol { font-size: .74rem; letter-spacing: .18em; text-transform: uppercase; color: var(--dorado); margin: 12px 0 22px; }
+    .autora-texto p { margin-bottom: 18px; }
+
+    /* ============ RESEÑAS ============ */
+    .resenas-resumen {
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+      margin: 0 auto 48px; text-align: center;
+    }
+    .resenas-resumen .nota { font-family: 'Cormorant Garamond', serif; font-size: 3.4rem; color: var(--hueso); line-height: 1; }
+    .estrellas-fila { color: var(--dorado); font-size: 1.5rem; letter-spacing: .14em; }
+    .resenas-resumen .cuantas { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--texto-suave); }
+    .resenas-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px; max-width: 980px; margin: 0 auto;
+    }
+    .resena {
+      background: var(--noche-3); border: 1px solid var(--linea); border-radius: 6px;
+      border-top: 3px solid var(--vino); padding: 30px 30px 28px;
+      box-shadow: var(--sombra); display: flex; flex-direction: column;
+    }
+    .resena .estrellas-r { color: var(--dorado); font-size: 1rem; letter-spacing: .1em; margin-bottom: 12px; }
+    .resena h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--hueso); font-style: italic; margin-bottom: 14px; line-height: 1.2; }
+    .resena p { font-size: .98rem; color: var(--texto); line-height: 1.7; margin-bottom: 18px; }
+    .resena .firma { margin-top: auto; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-top: 14px; border-top: 1px solid var(--linea); }
+    .resena .quien { font-size: .9rem; color: var(--vino-claro); font-weight: 500; }
+    .resena .cuando { font-size: .76rem; color: var(--texto-suave); letter-spacing: .04em; }
+    .resenas-fuente { text-align: center; margin-top: 34px; font-size: .84rem; color: var(--texto-suave); }
+    .resenas-fuente a { color: var(--vino-claro); border-bottom: 1px solid var(--linea); text-decoration: none; }
+    .resenas-fuente a:hover { color: var(--vino); border-color: var(--vino); }
+
+    /* ============ COMPRA ============ */
+    .formatos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 980px; margin: 0 auto; }
+    .formato {
+      background: var(--noche-3); border: 1px solid var(--linea); border-radius: 4px;
+      padding: 38px 30px; text-align: center; box-shadow: var(--sombra);
+      transition: transform .25s, border-color .25s;
+    }
+    .formato:hover { transform: translateY(-5px); border-color: var(--vino); }
+    .formato .icono { font-size: 2rem; margin-bottom: 12px; }
+    .formato h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--hueso); margin-bottom: 12px; }
+    .formato p { color: var(--texto-suave); font-size: .98rem; margin-bottom: 24px; }
+    .formato .extra { display: block; margin-top: 16px; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--texto-suave); }
+
+    /* ============ REDES ============ */
+    .redes { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .red {
+      display: inline-flex; align-items: center; gap: 11px; padding: 14px 26px;
+      background: var(--noche-3); border: 1px solid var(--linea); border-radius: 40px;
+      color: var(--hueso); text-decoration: none; font-size: .94rem;
+      transition: transform .2s, border-color .2s, color .2s, box-shadow .2s;
+    }
+    .red:hover { transform: translateY(-3px); border-color: var(--vino); color: var(--vino-claro); box-shadow: var(--sombra); }
+    .red svg { width: 19px; height: 19px; fill: currentColor; }
+
+    /* ============ FOOTER ============ */
+    footer {
+      padding: 52px 0 58px; text-align: center; border-top: 1px solid var(--linea);
+      background: var(--noche-2); color: var(--texto-suave); font-size: .9rem;
+    }
+    footer a { color: var(--vino-claro); text-decoration: none; border-bottom: 1px solid var(--linea); }
+    footer a:hover { color: var(--vino); border-color: var(--vino); }
+
+    /* ============ REVEAL ============ */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.show { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 42px; text-align: center; }
+      .cover-frame { max-width: 300px; margin: 0 auto; }
+      .hero-text .tagline { margin-left: auto; margin-right: auto; }
+      .cta-row { justify-content: center; }
+      .autora-grid { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+    }
+    @media (max-width: 760px) {
+      section { padding: 70px 0; }
+      .nav-toggle { display: block; }
+      nav .links {
+        position: absolute; top: 100%; left: 0; right: 0;
+        flex-direction: column; align-items: flex-start; gap: 0;
+        background: var(--noche); border-bottom: 1px solid var(--linea);
+        max-height: 0; overflow: hidden; transition: max-height .3s ease;
+      }
+      nav .links.open { max-height: 460px; }
+      nav .links a { padding: 15px 6vw; width: 100%; border-bottom: 1px solid var(--linea); font-size: .95rem; }
+    }
+  </style>
+  <!-- GoatCounter (analitica sin cookies) -->
+  <script data-goatcounter="https://rafamariscalroca.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav>
+    <div class="wrap">
+      <span class="brand">Viaje a mi destino</span>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="links" id="navLinks">
+        <a class="home" href="../index.html">&larr; La librería</a>
+        <a href="#sinopsis">Sinopsis</a>
+        <a href="#autora">La autora</a>
+        <a href="#resenas">Reseñas</a>
+        <a href="#comprar">Conseguirlo</a>
+        <a href="#redes">Redes</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="cover-frame reveal">
+        <img src="portada.jpg" alt="Portada de Viaje a mi destino, de Maika R. Breto"
+             loading="eager" decoding="async"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='grid';" />
+        <div class="cover-fallback" style="display:none;">
+          <div>Viaje a mi<br>destino</div>
+        </div>
+      </div>
+      <div class="hero-text reveal">
+        <div class="eyebrow">Romántica contemporánea · Saga Destino I</div>
+        <h1>Viaje a mi <span class="script">destino</span></h1>
+        <div class="autora">Maika R. Breto</div>
+        <p class="tagline">Porque no es dónde. Es con quién.</p>
+        <div>
+          <span class="badge"><span class="punto" aria-hidden="true"></span> Ya disponible en Amazon</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-vino" href="https://www.amazon.es/dp/B0HQC958MD" target="_blank" rel="noopener">Conseguir el libro</a>
+          <a class="btn btn-ghost" href="#sinopsis">Descubrir más</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ SINOPSIS ============ -->
+  <section id="sinopsis" class="alt">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">La <span>historia</span></h2>
+        <div class="rule reveal"></div>
+      </div>
+
+      <div class="cuerpo reveal">
+        <p>A los 42 años, María tiene una vida estable, una familia a la que adora y la sensación de vivir siempre el mismo día. Así que decide hacer algo diferente: mudarse a Asturias.</p>
+        <p>Lo que no tenía previsto era a Sergio. Treinta y tres años, mucha labia y un talento especial para encontrarse con ella justo cuando menos lo busca. Con él discute, se pica y se ríe más de lo que le gustaría admitir.</p>
+        <p class="suelta">Y mientras tanto, alguien a quien aún no conoce en persona se ha convertido en la voz con la que puede ser ella misma, sin filtros.</p>
+        <p class="cierre">Porque no es dónde. Es con quién.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AUTORA ============ -->
+  <section id="autora">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">Sobre la <span>autora</span></h2>
+        <div class="rule reveal"></div>
+      </div>
+      <div class="autora-grid">
+        <div class="medallon reveal">
+          <span class="inicial">M</span>
+        </div>
+        <div class="autora-texto reveal">
+          <h3>Maika R. Breto</h3>
+          <div class="rol">Autora de Viaje a mi destino</div>
+
+          <p>Soy una autora independiente de Barcelona, apasionada por la naturaleza, la fotografía y las historias que consiguen despertar emociones.</p>
+          <p>Me gusta escribir sobre personas imperfectas, relaciones humanas, segundas oportunidades y esos pequeños momentos cotidianos que, sin hacer demasiado ruido, pueden cambiar nuestras vidas. Y, por supuesto, siempre con una buena dosis de humor, porque creo que la vida, incluso en sus momentos más complicados, necesita unas cuantas risas.</p>
+          <p>«Viaje a mi destino» es mi primera novela publicada y la primera entrega de la Saga Destino. Actualmente estoy trabajando en nuevos proyectos literarios y descubriendo que esto de escribir es bastante adictivo.</p>
+
+          <div class="cta-row">
+            <a class="btn btn-ghost" href="#redes">Seguirla en redes</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEÑAS ============ -->
+  <section id="resenas" class="alt">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">Lo que dicen <span>los lectores</span></h2>
+        <div class="rule reveal"></div>
+        <p class="intro reveal">Opiniones de quienes ya han viajado con María a Asturias.</p>
+      </div>
+
+      <div class="resenas-resumen reveal">
+        <div class="nota">5,0</div>
+        <div class="estrellas-fila" aria-hidden="true">★★★★★</div>
+        <div class="cuantas">Valoración media · 2 reseñas</div>
+      </div>
+
+      <div class="resenas-grid">
+        <article class="resena reveal">
+          <div class="estrellas-r" aria-label="5 de 5 estrellas">★★★★★</div>
+          <h4>¡Una historia que engancha y te deja con ganas de más!</h4>
+          <p>Una novela romántica que te atrapa desde el principio gracias a unos protagonistas con personalidades muy atractivas, con los que enseguida conectas. La narración es ágil, fresca y muy amena, con una buena dosis de romance y sentido del humor que hace que las páginas vuelen. Al terminar este primer tomo, te quedas con muchísimas ganas de descubrir qué pasará después en la vida de sus protagonistas. ¡Una lectura ideal para desconectar, disfrutar y dejarse llevar! Perfecta para una tarde de sofá y manta. ¡Deseando leer el siguiente tomo!</p>
+          <div class="firma">
+            <span class="quien">Andrea M.</span>
+            <span class="cuando">29 nov 2026 · Tapa blanda</span>
+          </div>
+        </article>
+
+        <article class="resena reveal">
+          <div class="estrellas-r" aria-label="5 de 5 estrellas">★★★★★</div>
+          <h4>Buen debut de la escritora</h4>
+          <p>De 10. Y mira que no soy de novela romántica. Hubo un momento que me perdí en la historia, luego mirando para atrás vi que habia cambiado de capítulo, y ahora el protagonista era un chaval y retomé el hilo. Aún no me lo he terminado, pero por el momento la pinta es muy muy buena.</p>
+          <div class="firma">
+            <span class="quien">Nacho</span>
+            <span class="cuando">13 nov 2026 · Kindle</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="resenas-fuente reveal">Reseñas recogidas de <a href="https://www.amazon.es/dp/B0HQC958MD" target="_blank" rel="noopener">Amazon</a>. ¿Ya lo has leído? Deja la tuya allí.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRA ============ -->
+  <section id="comprar">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="section-title reveal">Consigue <span>el libro</span></h2>
+        <div class="rule reveal"></div>
+        <p class="intro reveal"><em>Viaje a mi destino</em> está disponible en Amazon en versión Kindle y en papel, en dos tomos.</p>
+      </div>
+      <div class="formatos">
+        <div class="formato reveal">
+          <div class="icono" aria-hidden="true">📱</div>
+          <h3>Versión Kindle</h3>
+          <p>La novela completa en tu lector o en la app de Kindle, para empezar el viaje ahora mismo.</p>
+          <a class="btn btn-vino" href="https://www.amazon.es/dp/B0HQC958MD" target="_blank" rel="noopener">Ir a Amazon</a>
+          <span class="extra">eBook · Kindle</span>
+        </div>
+        <div class="formato reveal">
+          <div class="icono" aria-hidden="true">📖</div>
+          <h3>Tapa blanda · Tomo I</h3>
+          <p>La primera parte de la historia de María y Sergio, en papel, para leer en el sofá con manta.</p>
+          <a class="btn btn-vino" href="https://www.amazon.es/dp/B0HQHL6CBW" target="_blank" rel="noopener">Ir a Amazon</a>
+          <span class="extra">Tapa blanda · Tomo I</span>
+        </div>
+        <div class="formato reveal">
+          <div class="icono" aria-hidden="true">📚</div>
+          <h3>Tapa blanda · Tomo II</h3>
+          <p>La continuación en papel, para descubrir qué pasa después en la vida de sus protagonistas.</p>
+          <a class="btn btn-vino" href="https://www.amazon.es/dp/B0HQJ23939" target="_blank" rel="noopener">Ir a Amazon</a>
+          <span class="extra">Tapa blanda · Tomo II</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REDES ============ -->
+  <section id="redes" class="alt">
+    <div class="wrap center">
+      <h2 class="section-title reveal">Sigue a <span>Maika</span></h2>
+      <div class="rule reveal"></div>
+      <p class="intro reveal">Comparte sus historias, sus fotos y el camino de la Saga Destino. Pásate a saludarla.</p>
+      <div class="redes reveal">
+        <a class="red" href="https://www.instagram.com/maikarbreto/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.23 1 .5 1.4.94.44.43.71.83.94 1.4.17.42.37 1.02.42 2.22.06 1.27.07 1.67.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.23.6-.5 1-.94 1.4-.43.44-.83.71-1.4.94-.42.17-1.02.37-2.22.42-1.27.06-1.67.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.23-1-.5-1.4-.94-.44-.43-.71-.83-.94-1.4-.17-.42-.37-1.02-.42-2.22C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.23-.6.5-1 .94-1.4.43-.44.83-.71 1.4-.94.42-.17 1.02-.37 2.22-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.16 0-3.5 0-4.74.07-.96.04-1.42.2-1.72.32-.36.14-.6.3-.86.56-.26.26-.42.5-.56.86-.12.3-.28.76-.32 1.72C3.73 8.77 3.72 9.1 3.72 12s0 3.23.07 4.47c.04.96.2 1.42.32 1.72.14.36.3.6.56.86.26.26.5.42.86.56.3.12.76.28 1.72.32 1.24.06 1.58.07 4.74.07s3.5 0 4.74-.07c.96-.04 1.42-.2 1.72-.32.36-.14.6-.3.86-.56.26-.26.42-.5.56-.86.12-.3.28-.76.32-1.72.06-1.24.07-1.58.07-4.47s0-3.23-.07-4.47c-.04-.96-.2-1.42-.32-1.72a2.3 2.3 0 0 0-.56-.86 2.3 2.3 0 0 0-.86-.56c-.3-.12-.76-.28-1.72-.32C15.5 4 15.16 4 12 4zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28zm6.3-2.1a1.16 1.16 0 1 1-2.32 0 1.16 1.16 0 0 1 2.32 0z"/></svg>
+          Instagram · @maikarbreto
+        </a>
+        <a class="red" href="https://maikarbreto.blogspot.com/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 7h-3.2a15.6 15.6 0 0 0-1.3-3.4A8.03 8.03 0 0 1 19.9 9zM12 4.1c.8 1 2 2.7 2.7 4.9H9.3C10 6.8 11.2 5.1 12 4.1zM8.6 5.6A15.6 15.6 0 0 0 7.3 9H4.1a8.03 8.03 0 0 1 4.5-3.4zM4.1 15a8.1 8.1 0 0 1 0-6h3.2a16.9 16.9 0 0 0 0 6H4.1zm4.5 3.4A15.6 15.6 0 0 1 7.3 15h3.2c.5 1.4 1.2 2.6 2.1 3.4zM12 19.9c-.8-1-2-2.7-2.7-4.9h5.4c-.7 2.2-1.9 3.9-2.7 4.9zm3.4-1.5c.5-1 1-2.2 1.3-3.4h3.2a8.03 8.03 0 0 1-4.5 3.4zm1.3-9.4a16.9 16.9 0 0 1 0 6h-9.4a16.9 16.9 0 0 1 0-6h9.4z"/></svg>
+          Blog de Maika
+        </a>
+      </div>
+      <p class="intro reveal" style="margin-top:26px;">También la encuentras en Facebook como <strong>Maika R. Breto</strong>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Maika R. Breto · <em>Viaje a mi destino</em>. Todos los derechos reservados.</p>
+    <p style="margin-top:8px;"><a href="../index.html">&larr; Volver a La librería</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
+      const closeMenu = () => {
+        navToggle.classList.remove('open');
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Abrir menú');
+      };
+      navToggle.addEventListener('click', () => {
+        const willOpen = !navLinks.classList.contains('open');
+        navToggle.classList.toggle('open', willOpen);
+        navLinks.classList.toggle('open', willOpen);
+        navToggle.setAttribute('aria-expanded', String(willOpen));
+        navToggle.setAttribute('aria-label', willOpen ? 'Cerrar menú' : 'Abrir menú');
+      });
+      navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+    }
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
