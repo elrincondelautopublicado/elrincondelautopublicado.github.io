@@ -181,6 +181,24 @@
     .nota .mano { font-size: 1.5rem; line-height: 1.55; color: var(--blanco); }
     .nota .firma { display: block; margin-top: 16px; font-family: 'Caveat', cursive; font-size: 1.45rem; color: var(--oro-claro); }
 
+
+    .col-escaparate { display: flex; flex-direction: column; gap: 22px; }
+    .amigos {
+      background: rgba(255,255,255,.05);
+      border: 1px solid var(--linea-clara);
+      border-left: 3px solid var(--oro);
+      padding: 24px 30px 26px;
+      border-radius: 4px;
+    }
+    .amigos .amigos-titulo { font-family: 'Caveat', cursive; font-size: 1.7rem; color: var(--oro-claro); display: block; margin-bottom: 4px; }
+    .amigos a.amigos-nombre {
+      font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 1.55rem;
+      color: var(--blanco); text-decoration: none; line-height: 1.2;
+      border-bottom: 2px solid var(--oro); transition: color .2s;
+    }
+    .amigos a.amigos-nombre:hover { color: var(--oro-claro); }
+    .amigos p { margin-top: 10px; color: var(--blanco-2); font-size: .98rem; line-height: 1.5; }
+
     @media (max-width: 920px) {
       .escaparate .wrap { grid-template-columns: 1fr; gap: 44px; }
       .nota { max-width: 560px; }
@@ -356,10 +374,17 @@
           <a class="btn btn-lapiz" style="color:var(--blanco-2);border-color:var(--oro);" href="#escribes">Escribo y quiero mi hueco</a>
         </div>
       </div>
+      <div class="col-escaparate">
+        <div class="amigos reveal">
+          <span class="amigos-titulo">Espacios amigos</span>
+          <a class="amigos-nombre" href="https://laferiadelautor.es" target="_blank" rel="noopener">La Feria del Autor</a>
+          <p>Otro escaparate para autores que publican solos. Pasa a conocerles.</p>
+        </div>
       <aside class="nota reveal" aria-label="Nota de la casa">
         <p class="mano">"En las librerías de barrio nadie te suelta a los tres segundos. Te preguntan qué te gusta y te ponen el libro justo en la mano. Eso es lo que quiero hacer aquí."</p>
         <span class="firma">— Rafa, el de la tienda</span>
       </aside>
+      </div>
     </div>
   </header>
 
