@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>La sangre imposible — Ana Peral García | Fantasía épica · Saga Gilraen</title>
+<link rel="canonical" href="https://elrincondelautopublicado.github.io/la-sangre-imposible/"/>
+<meta property="og:url" content="https://elrincondelautopublicado.github.io/la-sangre-imposible/"/>
+<meta name="description" content="La sangre imposible, de Ana Peral García. Primera novela de la saga de fantasía épica Gilraen: Siria, un reino arrebatado y Séfora, la reina de los dragones."/><meta name="author" content="Ana Peral García"/>
+<meta property="og:title" content="La sangre imposible — Ana Peral García"/><meta property="og:description" content="Siria estaba destinada a gobernar Rea. Lo más difícil no será encontrar aliados, sino entender en qué se está convirtiendo."/>
+<meta property="og:type" content="book"/><meta property="og:image" content="https://elrincondelautopublicado.github.io/la-sangre-imposible/portada.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:image" content="https://elrincondelautopublicado.github.io/la-sangre-imposible/portada.jpg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Alegreya:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
+<style>
+    :root {
+      --piedra: #f2e4c9;
+      --piedra-2: #e9d5ae;
+      --piedra-3: #f8efdb;
+      --dragon: #1d4e89;
+      --dragon-hondo: #10283f;
+      --sangre: #8c1d18;
+      --dorado: #a97c1f;
+      --texto: #2c2418;
+      --texto-suave: #5d4f36;
+      --linea: rgba(169, 124, 31, .45);
+      --sombra: 0 22px 58px rgba(74, 54, 20, .32);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--piedra); color: var(--texto); font-family: 'Alegreya', Georgia, serif; line-height: 1.75; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { max-width: 100%; }
+    ::selection { background: var(--dragon); color: #fff; }
+    .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+    nav { position: sticky; top: 0; z-index: 50; background: rgba(242, 228, 201, .95); backdrop-filter: blur(12px); border-bottom: 1px solid var(--linea); }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 0; }
+    .brand { font-family: 'Cinzel', serif; font-size: 1.15rem; font-weight: 600; color: var(--dragon-hondo); letter-spacing: .05em; }
+    nav .links { display: flex; align-items: center; gap: 24px; }
+    nav a { color: var(--texto-suave); text-decoration: none; font-size: .95rem; }
+    nav a:hover, nav a:focus-visible { color: var(--sangre); }
+    nav a.home { color: var(--dragon-hondo); font-weight: 600; }
+    .nav-toggle { display: none; background: none; border: 0; cursor: pointer; width: 42px; height: 34px; padding: 6px; }
+    .nav-toggle span { display: block; height: 2px; background: var(--dragon); margin: 5px 0; transition: transform .25s, opacity .25s; }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .btn { display: inline-flex; align-items: center; gap: 9px; padding: 14px 28px; border-radius: 3px; text-decoration: none; font-family: 'Cinzel', serif; font-size: .82rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; transition: transform .2s, box-shadow .2s, border-color .2s, color .2s; }
+    .btn-dragon { background: linear-gradient(135deg, var(--dragon), var(--dragon-hondo)); color: #fff; box-shadow: 0 12px 28px rgba(29, 78, 137, .35); }
+    .btn-dragon:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(29, 78, 137, .45); }
+    .btn-ghost { background: transparent; color: var(--dragon); border: 1px solid var(--linea); }
+    .btn-ghost:hover { border-color: var(--sangre); color: var(--sangre); transform: translateY(-2px); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    .section-title { font-family: 'Cinzel', serif; font-weight: 600; font-size: clamp(2rem, 5vw, 3.1rem); color: var(--dragon-hondo); line-height: 1.15; }
+    .section-title span { color: var(--sangre); }
+    .rule { width: 84px; height: 2px; background: linear-gradient(90deg, var(--dorado), transparent); margin: 20px 0 34px; }
+    .center { text-align: center; }
+    .center .rule { margin-left: auto; margin-right: auto; background: linear-gradient(90deg, transparent, var(--dorado), transparent); }
+    .eyebrow { font-family: 'Cinzel', serif; font-size: .78rem; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; color: var(--dorado); }
+    section { padding: 92px 0; }
+    .alt { background: var(--piedra-2); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+    .hero { padding: 66px 0 92px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: -260px; left: 50%; transform: translateX(-50%); width: 980px; height: 660px; pointer-events: none; background: radial-gradient(ellipse at center, rgba(140, 29, 24, .12), transparent 68%); }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: 62px; align-items: center; position: relative; }
+    .cover-frame { border-radius: 4px; overflow: hidden; box-shadow: var(--sombra); border: 1px solid var(--linea); transform: rotate(-1.2deg); transition: transform .4s; }
+    .cover-frame:hover { transform: rotate(0) translateY(-6px); }
+    .cover-frame img { display: block; width: 100%; height: auto; }
+    .hero-text h1 { font-family: 'Cinzel', serif; font-weight: 700; font-size: clamp(2.7rem, 7.5vw, 5rem); line-height: 1.08; color: var(--dragon-hondo); margin-top: 14px; }
+    .hero-text h1 .sangre { color: var(--sangre); }
+    .hero-text .autora { margin-top: 18px; font-family: 'Cinzel', serif; font-size: .9rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--dragon); }
+    .hero-text .tagline { margin-top: 24px; font-size: clamp(1.25rem, 2.6vw, 1.65rem); font-style: italic; color: var(--texto-suave); max-width: 32ch; line-height: 1.45; }
+    .badge { display: inline-flex; align-items: center; gap: 9px; margin-top: 22px; padding: 8px 16px; border: 1px solid var(--linea); border-radius: 40px; background: rgba(255, 255, 255, .45); font-family: 'Cinzel', serif; font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--texto); }
+    .badge .gota { width: 8px; height: 8px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--sangre); box-shadow: 0 0 0 4px rgba(140, 29, 24, .18); }
+    .cuerpo { max-width: 62ch; margin: 0 auto; }
+    .cuerpo p { margin-bottom: 22px; font-size: 1.18rem; }
+    .cuerpo p.suelta { font-size: 1.42rem; font-style: italic; color: var(--dragon-hondo); padding-left: 22px; border-left: 3px solid var(--sangre); }
+    .intro { max-width: 58ch; margin: 0 auto 34px; color: var(--texto-suave); text-align: center; font-size: 1.12rem; }
+    .autora-grid { display: grid; grid-template-columns: 300px 1fr; gap: 54px; align-items: center; max-width: 980px; margin: 0 auto; }
+    .medallon { justify-self: center; width: 260px; height: 260px; border-radius: 50%; overflow: hidden; background: #000; display: grid; place-items: center; box-shadow: var(--sombra); border: 3px solid var(--dorado); }
+    .medallon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .autora-texto h3 { font-family: 'Cinzel', serif; font-size: clamp(1.7rem, 3.4vw, 2.3rem); color: var(--dragon-hondo); }
+    .autora-texto .rol { font-family: 'Cinzel', serif; font-size: .76rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--dorado); margin: 12px 0 22px; }
+    .autora-texto p { margin-bottom: 18px; font-size: 1.15rem; }
+    .formatos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; max-width: 980px; margin: 0 auto; }
+    .formato { background: var(--piedra-3); border: 1px solid var(--linea); border-radius: 4px; padding: 38px 30px; text-align: center; box-shadow: var(--sombra); transition: transform .25s, border-color .25s; }
+    .formato:hover { transform: translateY(-5px); border-color: var(--sangre); }
+    .formato .icono { font-size: 2rem; margin-bottom: 12px; }
+    .formato h3 { font-family: 'Cinzel', serif; font-size: 1.35rem; color: var(--dragon-hondo); margin-bottom: 12px; }
+    .formato p { color: var(--texto-suave); font-size: 1.05rem; margin-bottom: 24px; }
+    .formato .extra { display: block; margin-top: 16px; font-family: 'Cinzel', serif; font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--texto-suave); }
+    .firmado { max-width: 760px; margin: 48px auto 0; padding: 30px 34px; text-align: center; background: var(--piedra-3); border: 1px solid var(--linea); border-top: 3px solid var(--sangre); border-radius: 4px; box-shadow: var(--sombra); }
+    .firmado h3 { font-family: 'Cinzel', serif; font-size: 1.3rem; color: var(--dragon-hondo); margin-bottom: 10px; }
+    .firmado p { color: var(--texto-suave); font-size: 1.08rem; margin-bottom: 22px; }
+    .redes { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .red { display: inline-flex; align-items: center; gap: 11px; padding: 14px 26px; background: var(--piedra-3); border: 1px solid var(--linea); border-radius: 40px; color: var(--dragon-hondo); text-decoration: none; font-size: 1.05rem; font-weight: 500; transition: transform .2s, border-color .2s, color .2s; }
+    .red:hover { transform: translateY(-3px); border-color: var(--sangre); color: var(--sangre); }
+    footer { padding: 52px 0 58px; text-align: center; border-top: 1px solid var(--linea); background: var(--piedra-2); color: var(--texto-suave); font-size: 1rem; }
+    footer a { color: var(--dragon); text-decoration: none; border-bottom: 1px solid var(--linea); }
+    footer a:hover { color: var(--sangre); }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.show { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 42px; text-align: center; }
+      .cover-frame { max-width: 300px; margin: 0 auto; }
+      .hero-text .tagline { margin-left: auto; margin-right: auto; }
+      .cta-row { justify-content: center; }
+      .autora-grid { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+    }
+    @media (max-width: 760px) {
+      section { padding: 70px 0; }
+      .nav-toggle { display: block; }
+      nav .links { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; background: var(--piedra); border-bottom: 1px solid var(--linea); max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+      nav .links.open { max-height: 460px; }
+      nav .links a { padding: 15px 6vw; width: 100%; border-bottom: 1px solid var(--linea); }
+    }
+  </style>
+<script data-goatcounter="https://rafamariscalroca.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "La sangre imposible",
+  "author": {
+    "@type": "Person",
+    "name": "Ana Peral García"
+  },
+  "url": "https://elrincondelautopublicado.github.io/la-sangre-imposible/",
+  "inLanguage": "es-ES",
+  "genre": "Fantasía",
+  "description": "La sangre imposible, de Ana Peral García. Primera novela de la saga de fantasía épica Gilraen: Siria, un reino arrebatado y Séfora, la reina de los dragones.",
+  "image": "https://elrincondelautopublicado.github.io/la-sangre-imposible/portada.jpg"
+}
+</script>
+</head><body>
+<nav><div class="wrap"><span class="brand">La sangre imposible</span><button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+<div class="links" id="navLinks"><a class="home" href="../index.html">&larr; La librería</a><a href="#sinopsis">Sinopsis</a><a href="#autora">La autora</a><a href="#comprar">Conseguirlo</a><a href="#redes">Redes</a></div></div></nav>
+<header class="hero"><div class="wrap hero-grid">
+<div class="cover-frame reveal"><img src="portada.jpg" alt="Portada de La sangre imposible, de Ana Peral García" loading="eager" decoding="async"/></div>
+<div class="hero-text reveal"><div class="eyebrow">Fantasía épica · Saga Gilraen</div><h1>La <span class="sangre">sangre</span> imposible</h1><div class="autora">Ana Peral García</div>
+<p class="tagline">Lo más difícil no será encontrar aliados, sino entender en qué se está convirtiendo.</p><div><span class="badge"><span class="gota" aria-hidden="true"></span> Primer libro de Gilraen · Kindle, tapa blanda y tapa dura</span></div>
+<div class="cta-row"><a class="btn btn-dragon" href="https://link.amazon/B0503bamy" target="_blank" rel="noopener">Conseguir el libro</a><a class="btn btn-ghost" href="#sinopsis">Descubrir más</a></div></div>
+</div></header>
+<section id="sinopsis" class="alt"><div class="wrap"><div class="center"><h2 class="section-title reveal">La <span>historia</span></h2><div class="rule reveal"></div></div>
+<div class="cuerpo reveal"><p class="suelta">Siria estaba destinada a gobernar Rea.</p><p>Cuando Duncan le arrebata el reino a su padre, Siria tiene que huir con Séfora, la reina de los dragones. En una tierra dividida por viejas guerras, lo más difícil no será encontrar aliados, sino entender en qué se está convirtiendo.</p></div></div></section>
+<section id="autora"><div class="wrap"><div class="center"><h2 class="section-title reveal">Sobre la <span>autora</span></h2><div class="rule reveal"></div></div>
+<div class="autora-grid"><div class="medallon reveal"><img src="logo-anuscadigital.jpeg" alt="Logotipo de Anusca Digital"/></div>
+<div class="autora-texto reveal"><h3>Ana Peral García</h3><div class="rol">Escritora y creadora de Anusca Digital</div><p>Ana Peral García es escritora y creadora de Anusca Digital. <em>La sangre imposible</em> es su primera novela y el inicio de <em>Gilraen</em>, su saga de fantasía épica.</p>
+<div class="cta-row"><a class="btn btn-ghost" href="#redes">Seguirla en redes</a></div></div></div></div></section>
+<section id="comprar"><div class="wrap"><div class="center"><h2 class="section-title reveal">Consigue <span>el libro</span></h2><div class="rule reveal"></div>
+<p class="intro reveal"><em>La sangre imposible</em> está disponible en Amazon en Kindle, tapa blanda y tapa dura.</p></div>
+<div class="formatos">
+<div class="formato reveal"><div class="icono" aria-hidden="true">📱</div><h3>Edición Kindle</h3><p>El inicio de la saga Gilraen en tu lector o en la app de Kindle.</p><a class="btn btn-dragon" href="https://link.amazon/B0503bamy" target="_blank" rel="noopener">Ir a Amazon</a><span class="extra">eBook · Kindle</span></div>
+<div class="formato reveal"><div class="icono" aria-hidden="true">📖</div><h3>Tapa blanda</h3><p>La primera novela de Ana Peral García en papel, para la estantería.</p><a class="btn btn-dragon" href="https://link.amazon/B0503bamy" target="_blank" rel="noopener">Ir a Amazon</a><span class="extra">Papel · Tapa blanda</span></div>
+<div class="formato reveal"><div class="icono" aria-hidden="true">📚</div><h3>Tapa dura</h3><p>La edición en tapa dura, para guardar como se merece una saga.</p><a class="btn btn-dragon" href="https://link.amazon/B0503bamy" target="_blank" rel="noopener">Ir a Amazon</a><span class="extra">Papel · Tapa dura</span></div>
+</div>
+<div class="firmado reveal"><h3>¿Quieres tu ejemplar firmado?</h3><p>Pregúntale directamente a Ana por Instagram y ella te cuenta cómo conseguirlo.</p><a class="btn btn-ghost" href="https://www.instagram.com/anusca_digital/" target="_blank" rel="noopener">Escribir a Ana</a></div>
+</div></section>
+<section id="redes" class="alt"><div class="wrap center"><h2 class="section-title reveal">Sigue a <span>Ana Peral García</span></h2><div class="rule reveal"></div>
+<p class="intro reveal">Pásate a saludarla por sus redes, donde comparte el mundo de Gilraen como Anusca Digital.</p>
+<div class="redes reveal"><a class="red" href="https://www.instagram.com/anusca_digital/" target="_blank" rel="noopener">Instagram · @anusca_digital</a><a class="red" href="https://www.youtube.com/@AnuscaDigital" target="_blank" rel="noopener">YouTube · Anusca Digital</a><a class="red" href="https://www.tiktok.com/@anuscadigital" target="_blank" rel="noopener">TikTok · @anuscadigital</a></div></div></section>
+<section aria-label="También en esta estantería" style="max-width:980px;margin:0 auto;padding:48px 20px"><h2 style="text-align:center;margin:0 0 6px">También en esta estantería</h2><p style="text-align:center;opacity:.75;margin:0 0 24px">Más fantasía autopublicada en El Rincón del Autopublicado</p><div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center"><a href="../la-escuela-del-tiempo/" style="flex:1 1 160px;max-width:220px;text-decoration:none;color:inherit;background:rgba(127,127,127,.10);border:1px solid rgba(127,127,127,.35);border-radius:12px;padding:14px;text-align:center"><img src="../la-escuela-del-tiempo/portada.jpg" alt="La Escuela del Tiempo – El reloj sin manecillas" style="width:100%;height:220px;object-fit:cover;border-radius:8px" loading="lazy"><div style="margin-top:10px;font-weight:700">La Escuela del Tiempo – El reloj sin manecillas</div><div style="opacity:.75;font-size:.9em">P. J. Gutiérrez Morales</div></a><a href="../el-latido-del-vacio/" style="flex:1 1 160px;max-width:220px;text-decoration:none;color:inherit;background:rgba(127,127,127,.10);border:1px solid rgba(127,127,127,.35);border-radius:12px;padding:14px;text-align:center"><img src="../el-latido-del-vacio/portada.jpg" alt="El Latido del Vacío" style="width:100%;height:220px;object-fit:cover;border-radius:8px" loading="lazy"><div style="margin-top:10px;font-weight:700">El Latido del Vacío</div><div style="opacity:.75;font-size:.9em">J. Simon</div></a><a href="../luna-hacedora-de-sonrisas/" style="flex:1 1 160px;max-width:220px;text-decoration:none;color:inherit;background:rgba(127,127,127,.10);border:1px solid rgba(127,127,127,.35);border-radius:12px;padding:14px;text-align:center"><img src="../luna-hacedora-de-sonrisas/portada.jpg" alt="La saga de Luna" style="width:100%;height:220px;object-fit:cover;border-radius:8px" loading="lazy"><div style="margin-top:10px;font-weight:700">La saga de Luna</div><div style="opacity:.75;font-size:.9em">Sonia Ruiz Corcos</div></a></div></section>
+<footer><p>&copy; <span id="year"></span> Ana Peral García · <em>La sangre imposible</em>. Todos los derechos reservados.</p>
+<p style="margin-top:8px;"><a href="../index.html">&larr; Volver a La librería</a></p></footer>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (navToggle && navLinks) {
+      const closeMenu = () => { navToggle.classList.remove('open'); navLinks.classList.remove('open'); navToggle.setAttribute('aria-expanded', 'false'); navToggle.setAttribute('aria-label', 'Abrir menú'); };
+      navToggle.addEventListener('click', () => {
+        const willOpen = !navLinks.classList.contains('open');
+        navToggle.classList.toggle('open', willOpen);
+        navLinks.classList.toggle('open', willOpen);
+        navToggle.setAttribute('aria-expanded', String(willOpen));
+        navToggle.setAttribute('aria-label', willOpen ? 'Cerrar menú' : 'Abrir menú');
+      });
+      navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+    }
+    const io = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); }); }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script></body></html>
